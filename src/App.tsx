@@ -149,7 +149,7 @@ function Summary({ w, onReset }: { w: Wrapped; onReset: () => void }) {
           <Stat n={w.externalRepos.length} label="OSS projects" /><Stat n={w.newRepos} label="new repos" />
         </div>
         <p className="small muted">{w.languages.slice(0, 3).map((l) => l.name).join(' · ')}</p>
-        <p className="tiny">devwrapped.vercel.app</p>
+        <p className="tiny">devwrapped-akshaj.vercel.app</p>
       </div>
       <div className="actions">
         <button onClick={download}>Download card</button>
