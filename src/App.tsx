@@ -3,7 +3,7 @@ import { toPng } from 'html-to-image'
 import { getWrapped, fmtHour, isGhError, type Wrapped } from './github'
 
 const YEAR = new Date().getFullYear()
-const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 const LANG_COLORS = ['#7c5cff', '#22d3ee', '#f472b6', '#facc15', '#34d399']
 
 export default function App() {
@@ -69,7 +69,7 @@ function Deck({ w, onReset }: { w: Wrapped; onReset: () => void }) {
         <div className="row">
           <Stat n={w.prsOpened} label="pull requests" />
           <Stat n={w.prsMerged} label="merged" />
-          <Stat n={w.issues} label="issues opened" />
+          {w.issues > 0 && <Stat n={w.issues} label="issues opened" />}
         </div>
       </Card>
 
