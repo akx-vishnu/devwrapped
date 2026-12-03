@@ -34,7 +34,7 @@ h3 { font-size: clamp(22px, 4vw, 32px); line-height: 1.25; margin-bottom: 24px; 
 .hint { margin-top: 40px; color: var(--muted); }
 .big { font-size: clamp(64px, 14vw, 120px); font-weight: 800; letter-spacing: -.04em; line-height: 1; margin-bottom: 32px; }
 .big span { display: block; font-size: 20px; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-top: 8px; }
-.row, .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.row, .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
 .grid { grid-template-columns: repeat(2, 1fr); margin: 24px 0 16px; }
 .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 .stat b { display: block; font-size: 28px; } .stat span { color: var(--muted); font-size: 13px; }
@@ -49,6 +49,7 @@ h3 { font-size: clamp(22px, 4vw, 32px); line-height: 1.25; margin-bottom: 24px; 
 .repos { list-style: none; padding: 0; display: grid; gap: 14px; margin-bottom: 16px; }
 .repos li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: grid; gap: 4px; }
 .repos a { font-weight: 600; font-size: 18px; }
+.repos p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
 .share { background: linear-gradient(160deg, #1d1440, #0e1a2b); border: 1px solid var(--line); border-radius: 24px; padding: 28px; max-width: 460px; width: 100%; }
 .share h2 { font-size: 36px; margin-bottom: 8px; }
