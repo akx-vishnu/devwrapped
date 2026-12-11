@@ -1,5 +1,7 @@
 # DevWrapped
 
+![devwrapped running at https://devwrapped-akshaj.vercel.app](docs/screenshot.png)
+
 **Your year on GitHub, wrapped.** Enter any GitHub username and get a scroll-through year in review: commits, pull requests, open-source contributions, languages, coding rhythm, top repos and a shareable "developer persona" card you can download as a PNG.
 
 Live: https://devwrapped-akshaj.vercel.app

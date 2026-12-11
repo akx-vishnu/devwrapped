@@ -22,5 +22,18 @@
     "oxlint": "^1.94.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.0"
-  }
+  },
+  "description": "Your year on GitHub as shareable cards.",
+  "homepage": "https://devwrapped-akshaj.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akx-vishnu/devwrapped.git"
+  },
+  "keywords": [
+    "github",
+    "year-in-review",
+    "react",
+    "typescript"
+  ],
+  "license": "MIT"
 }
