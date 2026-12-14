@@ -27,4 +27,6 @@ npm run dev
 ## Notes
 Unauthenticated GitHub search allows about 10 requests a minute per network, and each wrap uses 4, so results are cached per session.
 
-Built by [Akshaj V Nair](https://akshajvnair-dev.vercel.app).
+Built by [Akshaj V Nair](https://akshajvnair.vercel.app).
+
+[![GitHub: akx-vishnu](https://img.shields.io/badge/GitHub-akx--vishnu-181717?logo=github)](https://github.com/akx-vishnu)
